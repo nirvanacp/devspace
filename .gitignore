@@ -1,0 +1,13 @@
+# Track only the devspace files and the public submodules; everything else in
+# the workspace folder stays local to each machine.
+/*
+!/.gitignore
+!/.gitmodules
+!/AGENTS.md
+!/README.md
+!/runtime
+!/let
+!/applets
+/applets/*
+!/applets/hacker-news
+!/applets/xlet

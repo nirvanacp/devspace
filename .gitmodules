@@ -1,0 +1,16 @@
+[submodule "runtime"]
+	path = runtime
+	url = https://github.com/nirvanacp/runtime.git
+	branch = develop
+[submodule "let"]
+	path = let
+	url = https://github.com/nirvanacp/let.git
+	branch = develop
+[submodule "applets/hacker-news"]
+	path = applets/hacker-news
+	url = https://github.com/nirvana-applets/hacker-news.git
+	branch = develop
+[submodule "applets/xlet"]
+	path = applets/xlet
+	url = https://github.com/nirvana-applets/xlet.git
+	branch = develop
