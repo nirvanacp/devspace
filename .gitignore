@@ -11,3 +11,4 @@
 /applets/*
 !/applets/hacker-news
 !/applets/xlet
+!/applets/servelets

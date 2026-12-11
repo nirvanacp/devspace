@@ -6,7 +6,7 @@ This folder is a Hacklet workspace, checked out from `nirvanacp/devspace`. Devsp
 | --- | --- | --- |
 | `runtime/` | `nirvanacp/runtime` | Everything that runs applets on a device: today the Hacklet Android app, its Rust host and the APK build |
 | `hacklet/` | `nirvanacp/hacklet` | The framework applets and servelets are built with: packages, tools, the Go servelet library and the builder guidance |
-| `applets/` | none, a plain folder | Applet repositories at any depth, such as `nirvana-applets/hacker-news`; a servelet lives in its applet's repository under `servelets/<id>/` |
+| `applets/` | none, a plain folder | Applet repositories at any depth, such as `nirvana-applets/hacker-news`; a servelet lives in its applet's repository under `servelets/<id>/`, and a servelet shared by several applets lives in `applets/servelets/<id>/`, such as `bookmarks` from `nirvana-applets/bookmark-servelet` |
 
 Other repositories cloned into the workspace folder or the applets folder stay local: the devspace `.gitignore` tracks only the files it names.
 
