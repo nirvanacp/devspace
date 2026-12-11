@@ -14,3 +14,7 @@
 	path = applets/xlet
 	url = https://github.com/nirvana-applets/xlet.git
 	branch = develop
+[submodule "applets/servelets"]
+	path = applets/servelets
+	url = https://github.com/nirvana-applets/bookmark-servelet.git
+	branch = develop
