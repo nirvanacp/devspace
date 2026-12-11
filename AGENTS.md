@@ -1,10 +1,10 @@
 # AGENTS.md
 
-This folder is a Nirvana workspace, checked out from `nirvanacp/devspace`. Devspace only pins the public repositories as git submodules; each folder below is its own repository with its own remote, history and instructions, and every change is committed in the repository that holds the file.
+This folder is a Hacklet workspace, checked out from `nirvanacp/devspace`. Devspace only pins the public repositories as git submodules; each folder below is its own repository with its own remote, history and instructions, and every change is committed in the repository that holds the file.
 
 | Folder | Repository | What it is |
 | --- | --- | --- |
-| `runtime/` | `nirvanacp/runtime` | Everything that runs applets on a device: today the Genesis Android app, its Rust host and the APK build |
+| `runtime/` | `nirvanacp/runtime` | Everything that runs applets on a device: today the Hacklet Android app, its Rust host and the APK build |
 | `let/` | `nirvanacp/let` | The framework applets and servelets are built with: packages, tools, the Go servelet library and the builder guidance |
 | `applets/` | none, a plain folder | Applet repositories at any depth, such as `nirvana-applets/hacker-news`; a servelet lives in its applet's repository under `servelets/<id>/` |
 
