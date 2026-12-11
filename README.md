@@ -10,7 +10,7 @@ cd devspace
 | Path | Repository |
 | --- | --- |
 | `runtime/` | [nirvanacp/runtime](https://github.com/nirvanacp/runtime) |
-| `let/` | [nirvanacp/let](https://github.com/nirvanacp/let) |
+| `hacklet/` | [nirvanacp/hacklet](https://github.com/nirvanacp/hacklet) |
 | `applets/hacker-news/` | [nirvana-applets/hacker-news](https://github.com/nirvana-applets/hacker-news) |
 | `applets/xlet/` | [nirvana-applets/xlet](https://github.com/nirvana-applets/xlet) |
 

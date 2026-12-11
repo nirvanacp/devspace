@@ -2,9 +2,9 @@
 	path = runtime
 	url = https://github.com/nirvanacp/runtime.git
 	branch = develop
-[submodule "let"]
-	path = let
-	url = https://github.com/nirvanacp/let.git
+[submodule "hacklet"]
+	path = hacklet
+	url = https://github.com/nirvanacp/hacklet.git
 	branch = develop
 [submodule "applets/hacker-news"]
 	path = applets/hacker-news
